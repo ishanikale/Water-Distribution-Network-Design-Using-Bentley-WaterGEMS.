@@ -1,0 +1,63 @@
+Page 1                                    Mon Oct 12 23:30:25 2026
+
+******************************************************************
+*                        W A T E R G E M S                       *
+*                   Hydraulic and Water Quality                  *
+*                   Analysis for Pipe Networks                   *
+*                         Version 25.0                           *
+******************************************************************
+
+ 
+  Number of Junctions................ 10
+  Number of Reservoirs............... 1
+  Number of Tanks ................... 0
+  Number of Pipes ................... 12
+  Number of Pumps ................... 0
+  Number of Variable Speed Pumps .... 0
+  Number of Valves .................. 0
+  Headloss Formula .................. Hazen-Williams
+  Hydraulic Timestep ................ 1.00 hrs
+  Hydraulic Accuracy ................ 0.001000
+  Status Check Frequency ............ 2
+  Maximum Trials Checked ............ 10
+  Damping Limit Threshold ........... 0.000000
+  Maximum Trials .................... 40
+  Quality Analysis .................. None
+  Specific Gravity .................. 1.00
+  Relative Kinematic Viscosity ...... 0.98
+  Relative Chemical Diffusivity ..... 1.00
+  Demand Multiplier ................. 1.00
+  Total Duration .................... 0.00 hrs/n
+  Reporting Criteria:
+    No Nodes
+    No Links
+ 
+[Analysis Started]
+Mon Oct 12 23:30:27 2026
+
+
+[0:00:00] Balancing the network:
+  Trial  1: relative flow change >>>             6.168200
+  Trial  2: relative flow change >>>             0.235698
+  Trial  3: relative flow change >>>             0.113240
+  Trial  4: relative flow change >>>             0.013763
+  Trial  5: relative flow change >>>             0.000047
+  maximum flow change = 0.0034 for Link 51
+  maximum head error  = 0.0000 for Link 54
+
+Balanced after 5 trials; relative flow change   0.000047
+
+[0:00:00 Time Step Flow Summary]
+  Flow Supplied 54.13 gpm
+  Flow Demanded 54.13 gpm
+  Flow Stored 0.00 gpm
+
+[0:00:00 Status Changes]
+  Reservoir 41 is emptying
+ 
+[0:00:00 Time Step Messages]
+  INFO | Negative pressures
+
+
+[Analysis Ended]
+Mon Oct 12 23:30:27 2026

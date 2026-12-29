@@ -1,6 +1,6 @@
 # Water Distribution Network Design Using Bentley WaterGEMS
 
-**Academic project:** Flexi Credit Course, Group 9  
+**Academic project:** 
 **Institution:** Symbiosis Institute of Technology, Pune  
 **Software:** Bentley WaterGEMS  
 **Model represented in the submitted report:** 1 elevated service reservoir (ESR), 10 junctions and 12 pipes.
